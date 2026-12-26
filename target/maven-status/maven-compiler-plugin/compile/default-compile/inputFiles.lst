@@ -1,0 +1,10 @@
+D:\Emsi S9\JEE\TP\lab2\lab04\src\main\java\test\MainTest.java
+D:\Emsi S9\JEE\TP\lab2\lab04\src\main\java\entities\Machine.java
+D:\Emsi S9\JEE\TP\lab2\lab04\src\main\java\services\SalleService.java
+D:\Emsi S9\JEE\TP\lab2\lab04\src\main\java\dao\AbstractHibernateDao.java
+D:\Emsi S9\JEE\TP\lab2\lab04\src\main\java\dao\IDao.java
+D:\Emsi S9\JEE\TP\lab2\lab04\src\main\java\entities\Salle.java
+D:\Emsi S9\JEE\TP\lab2\lab04\src\main\java\dao\SalleDao.java
+D:\Emsi S9\JEE\TP\lab2\lab04\src\main\java\services\MachineService.java
+D:\Emsi S9\JEE\TP\lab2\lab04\src\main\java\util\HibernateUtil.java
+D:\Emsi S9\JEE\TP\lab2\lab04\src\main\java\dao\MachineDao.java
